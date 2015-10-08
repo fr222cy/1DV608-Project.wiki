@@ -7,15 +7,15 @@ If a user types in the right answer the quiz will be closed until the next day, 
 ## Requirements
 
 ### Base Requirements
-B1. Use MVC.
-B2. A new question will appear each day.
-B3. A user can answer the question.
-B4. If the user win, the quiz will end for the day.
-B5. The Web-app supports images.
+* B1. Use MVC.
+* B2. A new question will appear each day.
+* B3. A user can answer the question.
+* B4. If the user win, the quiz will end for the day.
+* B5. The Web-app supports images.
 
 ### Other Requirements
-R1. If the user wins. He will type in a username, that username will be presented as a winner the next day.
-R2. Each user has 5 attempts per PC.
-TODO: more requirements
+* R1. If the user wins. He will type in a username, that username will be presented as a winner the next day.
+* R2. Each user has 5 attempts per PC.
+* TODO: more requirements
 
 ## Test cases
