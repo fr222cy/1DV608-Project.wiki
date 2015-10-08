@@ -5,6 +5,8 @@ Each day a new question will be presented, every fourth hour a new tip will be p
 If a user types in the right answer the quiz will be closed until the next day, then a new question will appear. 
 
 ## Requirements
+MVC
+
 
 
 ## Test cases
