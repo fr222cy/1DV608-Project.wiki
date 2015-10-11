@@ -12,6 +12,7 @@ If a user types in the right answer the quiz will be closed until the next day, 
 * B3. A user can answer the question.
 * B4. If the user win, the quiz will end for the day.
 * B5. The Web-app supports images.
+* B6. Admin Page -> Add question/Reset Question/
 
 ### Other Requirements
 * R1. If the user wins. He will type in a username, that username will be presented as a winner the next day.
