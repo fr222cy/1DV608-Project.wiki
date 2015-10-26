@@ -26,4 +26,4 @@ The quiz will be open from 12:00 to  23:59:59 gmt+1.
 * R8. If the user is out of attempts, the submit button will be disabled, and no more tries will be allowed.
 
 ## Links
-[Test Cases](https://github.com/fr222cy/1DV608-Project/wiki/test_cases/)
+[Test Cases](https://github.com/fr222cy/1DV608-Project/wiki/test-cases/)
