@@ -24,11 +24,12 @@
 <td>submit button will be greyed out, and text "You are out of attempts for today.<br> Come back tomorrow at 12:00!" will be printed out</td>
 </tr>
 <tr>
-<td>TF 3</td>
-<td>14. Spelet ska har en genomsnittlig FPS över 50 på en icke-gamingdator</td>
-<td>En stadig Framerate.</td>
-<td>Starta upp spelet på en av skolans datorer (med  12G RAM, NVIDIA QUADRO 580, QUAD 2,8 GHz (GOOGLE CHROME)  </td>
-<tr>
+<td>TC 3</td>
+<td>R3. No Tag-input</td>
+<td>Type in <br> into the answerfield.</td>
+<td>"Not a valid answer"</td>
+<td>"Not a valid answert"</td>
+</tr>
 <td>TF 4</td>
 <td>14. Spelet ska har en genomsnittlig FPS över 50 på en icke-gamingdator</td>
 <td>En stadig Framerate.</td>
