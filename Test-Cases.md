@@ -38,16 +38,18 @@
 
 </tr>
 <tr>
-<td>TF 5</td>
-<td>B3. Highscoresystem</td>
-<td>hämta highscore listan</td>
-<td>Starta upp webbapplikationen, om värderna i databasen renderas ut sorterade i en table så ses testet som lyckat.</td>
+<td>TC 5</td>
+<td>R5 & R6 (Tips)</td>
+<td>Change the time of the Tips, to suite my current time. Current time 04:17, tip 1 time: 04:00, tip 2 time: 06:00</td>
+<td>Tip 1: Showed Tip 2:Not Showed</td>
+<td>Tip 1: Showed Tip 2:Not Showed</td>
 
 </tr>
 <tr>
-<td>TF 6</td>
-<td>B3. Highscoresystem</td>
-<td>Skicka highscores</td>
-<td>Spela en runda av spelet. Testar att spara poäng till databasen, om det lagras så anses testet lyckat </td>
-
+<td>TC 6</td>
+<td>R7. If user types in an invalid answer, it will not count as a try.</td>
+<td>Start the page, clean cookies. enter "<>" as answer. press submit, then enter 12345 as answer and press submit.</td>
+<td>"2 tries left"</td>
+<td>"2 tries left"</td>
 </tr>
+
