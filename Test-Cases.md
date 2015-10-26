@@ -1,17 +1,19 @@
-## Testfall
+## Test Case
 <table>
 <tr>
-<th>Testfall</th>
-<th>Krav</th>
-<th>Mål</th>
-<th>Testmetod</th>
+<th>Test Case</th>
+<th>Requirement</th>
+<th>Method</th>
+<th>Expected</th>
+<th>Result</th>
+<
 
 </tr>
 <tr>
-<td>TF 1</td>
-<td>1. Protagonisten ska vara styrbar med piltangenterna </td>
-<td>Höger,Vänster och hopp med piltangenterna</td>
-<td>Klicka på: Vänster, Höger och uppåt piltangeterna för att se resultatet när spelet körs.</td>
+<td>TC 1</td>
+<td>R1. If the user wins. He will type in a username, that username will be presented as a winner the for the day.  </td>
+<td>Win the quiz, type in Filip Rydberg</td>
+<td></td>
 
 </tr>
 <tr>
