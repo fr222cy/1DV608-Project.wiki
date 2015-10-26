@@ -10,15 +10,19 @@ The quiz will be open from 12:00 to  23:59:59 gmt+1.
 
 ### Base Requirements
 * B1. Use MVC.
-* B2. A new question will appear each day.
+* B2. A new question will appear if a user wins.
 * B3. A user can answer the question.
 * B4. If the user win, the quiz will end for the day.
-* B5. The Web-app supports images.
-* B6. Admin Page, where the admin can add and reset questions.
+* B5. Admin Page, where the admin can add questions and see general info about the quiz (winners, questions, users etc).
 
-### Other Requirements
+### Specific Requirements
 * R1. If the user wins. He will type in a username, that username will be presented as a winner the next day.
-* R2. Each user has 5 attempts per PC.
-* TODO: more requirements
+* R2. Each user has 3 attempts per cookie.
+* R3. No Tag-input
+* R4. A user is saved in a cookie until 12:00 next day.
+* R5. Tip 1 will be available at 15:00.
+* R6. Tip 2 will be available at 18:00.
+* R7. If user types in an invalid answer, it will not count as a try.
+* R8. 
 
 ## Test cases
