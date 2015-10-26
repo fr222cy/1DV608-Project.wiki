@@ -30,10 +30,11 @@
 <td>"Not a valid answer"</td>
 <td>"Not a valid answert"</td>
 </tr>
-<td>TF 4</td>
-<td>14. Spelet ska har en genomsnittlig FPS över 50 på en icke-gamingdator</td>
-<td>En stadig Framerate.</td>
-<td>Starta upp spelet på FLERA av skolans datorer (med  12G RAM, NVIDIA QUADRO 580, QUAD 2,8 GHz (GOOGLE CHROME & FIREFOX)  </td>
+<td>TC 4</td>
+<td>R4. A user is saved in a cookie until 12:00 next day.</td>
+<td>Create a new user. Check "Cookie Expires in Inspect Element -> resources" at 2015-10-26</td>
+<td>Cookie Expires 2015-10-27-11:00 GMT</td>
+<td>Cookie Expires 2015-10-27-11:00 GMT</td>
 
 </tr>
 <tr>
