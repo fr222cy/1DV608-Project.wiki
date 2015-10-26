@@ -1,6 +1,8 @@
 ## Vision
 A day-based quiz-game!
-Each day a new question will be presented, every two hours from 12pm a new tip will be presented. Each user have 5 attempts and then they won't be given more attempts. 
+Each day a new question will be presented, The goal is to answer the question correctly, 2 tips will be showed each day at different times. If a user answers the question correctly the quiz will completed and no other user can use it anymore that day. 
+
+The quiz will open at 12:00 and close at 23:59:59 gmt+1. 
 
 If a user types in the right answer the quiz will be closed until the next day, then a new question will appear. 
 
