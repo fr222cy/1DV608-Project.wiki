@@ -6,7 +6,7 @@
 <th>Method</th>
 <th>Expected</th>
 <th>Result</th>
-<
+
 
 </tr>
 <tr>
@@ -15,13 +15,13 @@
 <td>Win the quiz, type in Filip Rydberg</td>
 <td>The winner 2015-10-26 was Filip Rydberg</td>
 <td>The winner 2015-10-26 was Filip Rydberg</td>
-
 </tr>
 <tr>
-<td>TF 2</td>
-<td>2. Lokalt väder ska renderas ut på sidan.  & Baskrav 1</td>
-<td>Beroende på din position ska: Stad, Väder och Väderbeskrivning  renderas ut på HTML-sidan.</td>
-<td>Starta applikationen samtidigt på två olika positioner(städer) med hjälp av en annan användare och se om resultatet stämmer överens</td>
+<td>TC 2</td>
+<td>R2. Each user has 3 attempts per cookie.</td>
+<td>Type in three wrong attempts</td>
+<td>submit button will be greyed out, and text "You are out of attempts for today.<br> Come back tomorrow at 12:00!" will be printed out</td>
+<td>submit button will be greyed out, and text "You are out of attempts for today.<br> Come back tomorrow at 12:00!" will be printed out</td>
 </tr>
 <tr>
 <td>TF 3</td>
