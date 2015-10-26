@@ -25,4 +25,5 @@ The quiz will be open from 12:00 to  23:59:59 gmt+1.
 * R7. If user types in an invalid answer, it will not count as a try.
 * R8. If the user is out of attempts, the submit button will be disabled, and no more tries will be allowed.
 
-## Test cases
+## Links
+[Test Cases](https://github.com/fr222cy/1DV608-Project/wiki/test_cases/)
