@@ -26,7 +26,7 @@
 <tr>
 <td>TC 3</td>
 <td>R3. No Tag-input</td>
-<td>Type in '<>>><html> into the answerfield.</td>
+<td>Type in '<>>><footer> into the answerfield.</td>
 <td>"Not a valid answer"</td>
 <td>"Not a valid answert"</td>
 </tr>
