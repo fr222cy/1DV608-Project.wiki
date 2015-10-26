@@ -13,7 +13,8 @@
 <td>TC 1</td>
 <td>R1. If the user wins. He will type in a username, that username will be presented as a winner the for the day.  </td>
 <td>Win the quiz, type in Filip Rydberg</td>
-<td></td>
+<td>The winner 2015-10-26 was Filip Rydberg</td>
+<td>The winner 2015-10-26 was Filip Rydberg</td>
 
 </tr>
 <tr>
