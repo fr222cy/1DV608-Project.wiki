@@ -27,4 +27,4 @@ The quiz will be open from 12:00 to  23:59:59 gmt+1.
 
 ## Links
 [Test Cases](https://github.com/fr222cy/1DV608-Project/wiki/test-cases/)<br>
-[Application](http://filiprydberg.se/php-project/index.php)
+[Application](http://filiprydberg.se/php-project/index.php) 
